@@ -1,0 +1,10 @@
+﻿Flask
+torch
+torchvision
+Pillow
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+ipython
