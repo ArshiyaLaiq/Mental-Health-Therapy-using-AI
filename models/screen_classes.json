@@ -1,0 +1,58 @@
+{
+    "depression_severity": [
+        "Mild",
+        "Moderate",
+        "Moderately severe",
+        "None-minimal",
+        "Severe",
+        "none",
+        NaN
+    ],
+    "depressiveness": [
+        "False",
+        "True",
+        NaN
+    ],
+    "suicidal": [
+        "False",
+        "True",
+        NaN
+    ],
+    "depression_diagnosis": [
+        "False",
+        "True",
+        NaN
+    ],
+    "depression_treatment": [
+        "False",
+        "True",
+        NaN
+    ],
+    "anxiety_severity": [
+        "0",
+        "Mild",
+        "Moderate",
+        "None-minimal",
+        "Severe"
+    ],
+    "anxiousness": [
+        "False",
+        "True",
+        NaN
+    ],
+    "anxiety_diagnosis": [
+        "False",
+        "True",
+        NaN
+    ],
+    "anxiety_treatment": [
+        "False",
+        "True",
+        NaN
+    ],
+    "sleepiness": [
+        "False",
+        "True",
+        NaN
+    ]
+}
